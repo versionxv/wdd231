@@ -32,7 +32,9 @@ function createPlaces() {
 
         title.textContent = place.name;
         info.textContent = place.description;
+
         location.textContent = place.address;
+        location.classList.add("location")
         
         pic.src = `images/${place.picture}`;
         pic.alt = place.name;

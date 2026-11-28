@@ -383,7 +383,7 @@ footer p {
 
 /* Join Page Details */
 
-.joining h1, .membership h2, .thanks h1 {
+.joining h1, .membership h2, .thanks h1, .discover {
     font-size: 1.4rem;
     text-align: center;
 }
@@ -569,3 +569,41 @@ dialog::backdrop {
 
 /* Discovery Page */
 
+.new-places {
+    display: grid;
+    gap: 1rem;
+    margin: 1rem 8px;
+}
+
+.new-places div {
+    border: 1px solid var(--primary-color);
+    background-color: var(--other-bg-color);
+    border-radius: 8px;
+    overflow: hidden;
+    display: grid;
+    grid-template-areas:
+        "name"
+        "pict"
+        "info"
+        "loc";
+}
+
+.new-places div h2 {
+    margin: 1rem 10px;
+    grid-area: name;
+}
+
+.new-places div img {
+    width: 100%;
+    grid-area: pict;
+}
+
+.new-places div p {
+    margin: 1rem 10px;
+    grid-area: info;
+}
+
+.new-places div p.location {
+    margin: 1rem 10px;
+    grid-area: loc;
+}

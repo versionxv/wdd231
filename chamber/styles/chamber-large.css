@@ -1,3 +1,18 @@
+@media (min-width: 38em) {
+  
+    .new-places div {
+      display: grid;
+    grid-template-areas:
+        "pict name"
+        "pict info"
+        "pict loc";
+    }
+
+    .new-places div img {
+      width: 300px;
+    }
+}
+
 @media (min-width: 50em) {
 	
     #menu {
@@ -127,7 +142,7 @@
 
     /* Thankyou Display */
 
-    .thanks h1 {
+    .thanks h1, .discover {
       margin: 0 auto;
       margin-top: 20px;
       margin-bottom: 20px;
@@ -138,6 +153,12 @@
       margin: 0 auto;
       max-width: 300px;
     }
+}
 
-    /* Discovery Page */
+@media (min-width: 64em) {
+
+  .new-places {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
 }
