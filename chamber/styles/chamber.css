@@ -392,11 +392,10 @@ footer p {
   display: grid;
   grid-template-columns: 1fr;
   gap: 2rem;
-  max-width: 1100px;
+  max-width: 80%;
   margin: 0 auto;
   padding: 1rem;
   background-color: var(--other-bg-color);
-  margin: 10px;
   border: 1px solid var(--primary-color);
 }
 

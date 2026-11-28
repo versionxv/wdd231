@@ -11,6 +11,10 @@
     .new-places div img {
       width: 300px;
     }
+
+    .join-container {
+      max-width: 90%;
+    }
 }
 
 @media (min-width: 50em) {
