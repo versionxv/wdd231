@@ -1,0 +1,160 @@
+:root {
+    --bg-color: black;
+    --reverse-bg: white;
+    --main-color: darkblue;
+    --second-color: blue;
+    --third-color: lightblue;
+}
+
+/*Basic Style */
+
+body {
+    background-color: var(--bg-color);
+    color: var(--reverse-bg);
+}
+
+.cinzel-regular {
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.cinzel-bold {
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.cinzel-black {
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+/* Standard Header */
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: var(--bg-color);
+}
+
+.name {
+    display: flex;
+    flex-flow: row;
+    align-items: center;
+}
+
+.name p {
+    margin-left: 15px;
+    font-size: 1.3rem;
+}
+
+.name a {
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+.name img {
+    width: 50px;
+    height: 50px;
+}
+
+.navigation a[aria-current="page"],
+.navigation a.active {
+    font-weight: bold;
+    border-bottom: 3px solid var(--third-color);
+    width: 60%;
+    margin: 0 auto;
+}
+
+#menu {
+    font-size: 1.5rem;
+    border: 0;
+    background: none;
+    cursor: pointer;
+    z-index: 100;
+    justify-self: end;
+}
+
+#menu::before {
+    content: "☰";
+    color: var(--reverse-bg);
+}
+
+#menu.open::before {
+    content: "❌";
+}
+
+nav {
+    display: none;
+}
+
+#menu.open + nav {
+    display: flex;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--second-color);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    z-index: 99;
+}
+
+.navigation {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 1.5rem 0;
+    margin: 0;
+    list-style: none;
+}
+
+.navigation li {
+    width: 100%;
+    text-align: center;
+}
+
+.navigation a {
+    display: block;
+    padding: 1rem;
+    text-decoration: none;
+    color: var(--reverse-bg);
+    font-size: 1.25rem;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    background-color: var(--main-color);
+}
+
+/* Video Modals */
+
+#video-modal {
+  padding: 0;
+  border: none;
+  background: transparent;
+  max-width: 90vw;
+  max-height: 90vh;
+}
+
+#video-modal::backdrop {
+  background: rgba(0, 0, 0, 0.85);
+  cursor: pointer;
+}
+
+#modal-video {
+  display: block;
+  max-width: 100%;
+  max-height: 90vh;
+  outline: none;
+}
