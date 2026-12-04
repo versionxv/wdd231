@@ -1,0 +1,74 @@
+[
+  {
+    "cName": "Mai Natsume",
+    "notablePlayer" : "VersionXV",
+    "playStyle": "High Mobility Rushdown",
+    "cInfo": "Something",
+    "comboVideoLink": "https://www.youtube.com/watch?v=-RfWLi_nt-0",
+    "cPic": "mai_portrait.webp",
+    "clip": "calculated.mp4"
+  },
+  {
+    "cName": "Naoto Kurogane",
+    "notablePlayer" : "Somedude",
+    "playStyle": "High Damage Rushdown",
+    "cInfo": "Something",
+    "comboVideoLink": "https://www.youtube.com/watch?v=-RfWLi_nt-0",
+    "cPic": "naoto_portrait.webp",
+    "clip": "calculated.mp4"
+  },
+  {
+    "cName": "Izanami",
+    "notablePlayer" : "Somedude",
+    "playStyle": "God of Death",
+    "cInfo": "Something",
+    "comboVideoLink": "https://www.youtube.com/watch?v=-RfWLi_nt-0",
+    "cPic": "izanami_portrait.webp",
+    "clip": "calculated.mp4"
+  },
+  {
+    "cName": "Es",
+    "notablePlayer" : "Zubreska, Monarch",
+    "playStyle": "Fast Shoto with Set Ups",
+    "cInfo": "Something",
+    "comboVideoLink": "https://www.youtube.com/watch?v=-RfWLi_nt-0",
+    "cPic": "es_portrait.webp",
+    "clip": "calculated.mp4"
+  },
+  {
+    "cName": "Azrael",
+    "notablePlayer" : "X",
+    "playStyle": "The GORILLA",
+    "cInfo": "Something",
+    "comboVideoLink": "https://www.youtube.com/watch?v=-RfWLi_nt-0",
+    "cPic": "azrael_portrait.webp",
+    "clip": "calculated.mp4"
+  },
+  {
+    "cName": "Nine the Phantom",
+    "notablePlayer" : "X",
+    "playStyle": "Long Normal Speciallist",
+    "cInfo": "Something",
+    "comboVideoLink": "https://www.youtube.com/watch?v=-RfWLi_nt-0",
+    "cPic": "nine_portrait.webp",
+    "clip": "calculated.mp4"
+  },
+  {
+    "cName": "Arakune",
+    "notablePlayer" : "X",
+    "playStyle": "War Crimes",
+    "cInfo": "Something",
+    "comboVideoLink": "https://www.youtube.com/watch?v=-RfWLi_nt-0",
+    "cPic": "arakune_portrait.webp",
+    "clip": "calculated.mp4"
+  },
+  {
+    "cName": "Rachel Alucard",
+    "notablePlayer" : "X",
+    "playStyle": "Hyper Screen Control Zoner",
+    "cInfo": "Something",
+    "comboVideoLink": "https://www.youtube.com/watch?v=-RfWLi_nt-0",
+    "cPic": "rachel_portrait.webp",
+    "clip": "calculated.mp4"
+  }
+]

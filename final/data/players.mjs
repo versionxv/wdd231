@@ -1,4 +1,4 @@
-[
+export const players = [
   {
     "gamerTag": "VersionXV",
     "mainChar": "Mai Natsume",

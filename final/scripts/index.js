@@ -1,16 +1,46 @@
-const today = new Date();
+async function createSpot(jsonPath = "./data/characters.json") {
+    
+    const container = document.querySelector(".container");
+    container.innerHTML = "";
 
-const currentYear = today.getFullYear();
+    try {
+        const response = await fetch(jsonPath);
+        if (!response.ok) throw new Error(`Impossible to load the file: ${response.status}`);
+        
+        const dataList = await response.json();
 
-document.getElementById('currentyear').textContent = currentYear
+        const randomIndex = Math.floor(Math.random() * dataList.length);
+        const randomCharacter = dataList[randomIndex];
 
-document.getElementById('lastmodified').textContent = document.lastModified;
+        let card = document.createElement("div");
 
-const hambutton = document.querySelector('#menu');
+        let title = document.createElement("h2");
+        let fullArt = document.createElement("img");
+        let desc = document.createElement("p");
+        let movie = document.createElement("video");
 
-const navigation = document.querySelector('.navigation');
+        title.textContent = randomCharacter.cName;
+        desc.textContent = randomCharacter.cInfo;
 
-hambutton.addEventListener('click', () => {
-    navigation.classList.toggle('open');
-    hambutton.classList.toggle('open');
-})
+        fullArt.src = `images/${randomCharacter.cPic}`;
+        fullArt.alt = `${randomCharacter.cPic} Full Art Portrait`;
+
+        movie.src = `videos/${randomCharacter.clip}`;
+        movie.controls = true;
+
+        card.appendChild(title);
+        card.appendChild(fullArt);
+        card.appendChild(desc);
+        card.appendChild(movie);
+
+        container.appendChild(card);  
+
+    } catch (error) {
+        console.error("Error while reading:", error);
+        container.innerHTML = `<p class="error">Error while loading the list.</p>`;
+    }
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+    createSpot();
+});
