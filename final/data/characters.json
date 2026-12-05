@@ -3,72 +3,72 @@
     "cName": "Mai Natsume",
     "notablePlayer" : "VersionXV",
     "playStyle": "High Mobility Rushdown",
-    "cInfo": "Something",
+    "cInfo": "Mai is a strong beginner friendly character with many neutral tools to keep opponents at bay or rush in and start pressure. She has many tools for the midrange and fullscreen with big normals, her command dash, and her flip. Mai's command dash and flip give her amazing mobility that she can use in many situations, as well as access lunge and dive followups from her command dash and command flip, respectively.",
     "comboVideoLink": "https://www.youtube.com/watch?v=-RfWLi_nt-0",
     "cPic": "mai_portrait.webp",
     "clip": "calculated.mp4"
   },
   {
     "cName": "Naoto Kurogane",
-    "notablePlayer" : "Somedude",
+    "notablePlayer" : "Kingy",
     "playStyle": "High Damage Rushdown",
-    "cInfo": "Something",
-    "comboVideoLink": "https://www.youtube.com/watch?v=-RfWLi_nt-0",
+    "cInfo": "Naoto can convert most hits into great damage thanks to his strong combo game, mainly due to his unique Enhancer mechanic - if Naoto performs a special move while dashing, it will gain new properties. These new properties give him excellent corner carry and side swap potential, allowing most hits to reach the corner. Furthermore, Naoto has solid okizeme, meaning any converted hit can lead into his unending stagger pressure with very safe frame advantage on his normals. ",
+    "comboVideoLink": "https://www.youtube.com/watch?v=mvYhZ57JSA0",
     "cPic": "naoto_portrait.webp",
-    "clip": "calculated.mp4"
+    "clip": "naoto.mp4"
   },
   {
     "cName": "Izanami",
-    "notablePlayer" : "Somedude",
+    "notablePlayer" : "CCC",
     "playStyle": "God of Death",
-    "cInfo": "Something",
-    "comboVideoLink": "https://www.youtube.com/watch?v=-RfWLi_nt-0",
+    "cInfo": "Izanami is an offensive powerhouse with a multitude of options to open the opponent up and start her turn. Between her powerful Drive, great mobility, and abundance of tools, she can go from an evasive zoning playstyle to a relentless rushdown character. With a strong okizeme, terrifying mixup options, and a unique Passive Super Armor special, few can match Izanami's offensive prowess. ",
+    "comboVideoLink": "https://www.youtube.com/watch?v=4KsBHbPJbhE",
     "cPic": "izanami_portrait.webp",
-    "clip": "calculated.mp4"
+    "clip": "ccc.mp4"
   },
   {
     "cName": "Es",
-    "notablePlayer" : "Zubreska, Monarch",
+    "notablePlayer" : "Zubreska",
     "playStyle": "Fast Shoto with Set Ups",
-    "cInfo": "Something",
-    "comboVideoLink": "https://www.youtube.com/watch?v=-RfWLi_nt-0",
+    "cInfo": "Es is a well rounded character that has straightforward tools such as a fast projectile and a DP. Es's unique mechanics involve her Drive and her Bors buff. Es's Drive allows her to set crests after certain attacks that deal damage after a set period of time. Es's Bors buff gives her the ability to use an enhanced version of each of her specials. Es's normals also have amazing range that she can use to dominate the midrange. In short, Es has a strong neutral game.",
+    "comboVideoLink": "https://www.youtube.com/watch?v=gCD7jc1o4-s",
     "cPic": "es_portrait.webp",
-    "clip": "calculated.mp4"
+    "clip": "es.mp4"
   },
   {
     "cName": "Azrael",
-    "notablePlayer" : "X",
+    "notablePlayer" : "Redhydra",
     "playStyle": "The GORILLA",
-    "cInfo": "Something",
-    "comboVideoLink": "https://www.youtube.com/watch?v=-RfWLi_nt-0",
+    "cInfo": "Behold, how a real man battles",
+    "comboVideoLink": "https://www.youtube.com/watch?v=X9OBGIn8CLQ",
     "cPic": "azrael_portrait.webp",
-    "clip": "calculated.mp4"
+    "clip": "azrael.mp4"
   },
   {
     "cName": "Nine the Phantom",
-    "notablePlayer" : "X",
-    "playStyle": "Long Normal Speciallist",
-    "cInfo": "Something",
-    "comboVideoLink": "https://www.youtube.com/watch?v=-RfWLi_nt-0",
+    "notablePlayer" : "Joagetsu",
+    "playStyle": "Long Normal Spell Caster",
+    "cInfo": "Nine the Phantom focuses on mid-long range setplay and screen control. She has many unique twists on traditional characters including a teleport dash, unique gatlings, and Drive. Instead of a traditional dash and airdash, Nine's movement comes from teleports, letting her move across the screen in unique ways. On offense, Nine can uniquely gatling her standing/crouching normals into any other standing/crouching normal. This does not apply to command normals, however. This ties into her Drive, which lets Nine cast spells depending on normal attacks that were recently blocked or hit. These spells make up a diverse set of tools that add to Nine's strong setplay and okizeme. While she can stick to a simple gameplan, Nine rewards smart and creative play with her massive toolset.",
+    "comboVideoLink": "https://www.youtube.com/watch?v=yafKXoLR4mQ",
     "cPic": "nine_portrait.webp",
-    "clip": "calculated.mp4"
+    "clip": "joagetsu.mp4"
   },
   {
     "cName": "Arakune",
-    "notablePlayer" : "X",
+    "notablePlayer" : "Receita Federal",
     "playStyle": "War Crimes",
-    "cInfo": "Something",
-    "comboVideoLink": "https://www.youtube.com/watch?v=-RfWLi_nt-0",
+    "cInfo": "Arakune is a very unique character with attacks, movement, and a playstyle unlike any other. Arakune's playstyle revolves around using his Drive Attacks to put his opponent in a Cursed state. Each of his Drive attacks build a special gauge, Crimson (commonly called Curse), on his opponent. Once the gauge is filled and his opponent is Cursed Arakune is free to run safe, unreactable mixups and deal big damage for a short time. This mixup includes high-lows, crossups, guard breaks, and whatever else you can think of.",
+    "comboVideoLink": "https://www.youtube.com/watch?v=EZLTwRfWhb0",
     "cPic": "arakune_portrait.webp",
-    "clip": "calculated.mp4"
+    "clip": "arakune.mp4"
   },
   {
     "cName": "Rachel Alucard",
-    "notablePlayer" : "X",
+    "notablePlayer" : "Schwi",
     "playStyle": "Hyper Screen Control Zoner",
-    "cInfo": "Something",
-    "comboVideoLink": "https://www.youtube.com/watch?v=-RfWLi_nt-0",
+    "cInfo": "Rachel is a high skill-floor/high skill-ceiling character. Her gameplan is a mix between strong zoning/screen control in neutral and strong mixup/setplay on offense. Her drive is a unique wind mechanic that can influence not only Rachel's movement and momentum, but her projectiles and even her opponent to a degree. ",
+    "comboVideoLink": "https://www.youtube.com/watch?v=V3nO-VeBmvo",
     "cPic": "rachel_portrait.webp",
-    "clip": "calculated.mp4"
+    "clip": "rachel.mp4"
   }
 ]
